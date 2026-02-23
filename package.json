@@ -1,0 +1,25 @@
+{
+  "name": "sos2526-lab",
+  "version": "0.0.0",
+  "description": "",
+  "homepage": "https://github.com/alecamsan1/prueba1#readme",
+  "bugs": {
+    "url": "https://github.com/alecamsan1/prueba1/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/alecamsan1/prueba1.git"
+  },
+  "license": "ISC",
+  "author": "Ale",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "cool-ascii-faces": "^1.3.4",
+    "express": "^5.2.1"
+  }
+}
